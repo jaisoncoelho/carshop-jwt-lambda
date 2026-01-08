@@ -1,0 +1,22 @@
+{
+  "name": "carshop-jwt-lambda",
+  "version": "1.0.0",
+  "description": "Lambda function to generate JWT tokens for CarShop Manager",
+  "main": "src/jwt-generator.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  },
+  "keywords": [
+    "lambda",
+    "jwt",
+    "aws",
+    "carshop"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
+
